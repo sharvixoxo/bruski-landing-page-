@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bruski – gooey goodness in every bite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=EB+Garamond:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.3l7.1-.7z"/></symbol></svg>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="#top"><img src="images/mascot.jpg" alt=""><span class="serif">Bruski</span></a>
+    <a class="btn alt" href="#order">Order a box</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="label">
+      <img class="mascot" src="images/mascot.jpg" alt="Bruski’s baker mascot whisking a bowl">
+      <span class="wordmark serif">Bruski</span>
+      <h1>Gooey goodness in every bite.</h1>
+      <p>Soft cookies, scoopable dough and iced drinks, made to be shared (or not).</p>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+    <div class="burst"><img src="images/cookie.jpg" alt="A golden cookie with a bite taken out"></div>
+  </header>
+
+  <section class="panel" id="menu">
+    <h2>Pick your treat</h2>
+    <p class="sub">A few of the things coming out of the Bruski kitchen.</p>
+    <div class="menu">
+      <article class="item">
+        <img src="images/matcha.jpg" alt="Iced matcha drink with a scoop of matcha powder">
+        <h3>The Matcha Man</h3>
+        <p>Cold, creamy and very green.</p>
+      </article>
+      <article class="item">
+        <img src="images/cookie-dough.jpg" alt="Close-up of chocolate chip cookie dough">
+        <h3>Cookie dough</h3>
+        <p>Chocolate chips, brown sugar, one big spoon.</p>
+      </article>
+      <article class="item">
+        <img src="images/choko-lava.jpg" alt="Iced chocolate drink with a molten chocolate cookie">
+        <h3>Choko Lava Cake</h3>
+        <p>Dark chocolate, still warm in the middle.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="perks" aria-label="Why Bruski">
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><h3>Soft in the middle</h3><p>Crisp edges, gooey centres.</p></div>
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><h3>Small batches</h3><p>Baked often, so it’s always fresh.</p></div>
+    <div class="perk"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><h3>Something cold too</h3><p>Iced drinks to wash it all down.</p></div>
+  </section>
+
+  <section class="cta" id="order">
+    <h2>Save me a cookie.</h2>
+    <p>Leave your email and we’ll tell you the moment Bruski opens its doors.</p>
+    <form id="form">
+      <input type="email" required placeholder="you@example.com" aria-label="Email address">
+      <button class="btn alt" type="submit">Get cookie news</button>
+    </form>
+    <p class="ok" id="ok" role="status">You’re on the list. We’ll save you a cookie.</p>
+  </section>
+
+  <footer><span class="serif">Bruski · baked with love</span></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
